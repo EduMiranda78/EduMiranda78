@@ -4,7 +4,7 @@
 
 **Linux · Redes · Segurança · Infraestrutura · Automação**
 
-Administrador de sistemas e profissional de infraestrutura com foco em ambientes Linux, redes, segurança, servidores e automação de processos.
+Sócio e gestor de tecnologia da Sanar Contabilidade e criador de produtos digitais sob a marca MirandaStack — infraestrutura Linux, redes, segurança, automação e aplicações web com Django e IA aplicada.
 
 [![Miranda Stack](https://img.shields.io/badge/Miranda_Stack-mirandastack.com-f4b740?style=for-the-badge&logo=linux&logoColor=black)](https://mirandastack.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Eduardo_Miranda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardoomiranda/)
